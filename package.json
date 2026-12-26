@@ -1,0 +1,48 @@
+{
+  "name": "thailand-tm47-calendar",
+  "version": "1.0.0",
+  "description": "Zero-dependency Thailand Immigration TM47 90-day reporting window and TM30 24-hour notification deadline calculator in ES modules & TypeScript.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src/",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "thailand",
+    "tm47",
+    "90-day-report",
+    "tm30",
+    "immigration",
+    "visa",
+    "expat",
+    "calendar",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "homepage": "https://thaivisa.net/tools/90-day-report/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThaiVisa/thailand-tm47-calendar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThaiVisa/thailand-tm47-calendar/issues"
+  },
+  "author": "ThaiVisa.net (https://thaivisa.net/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
