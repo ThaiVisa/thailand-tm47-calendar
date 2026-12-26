@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Thailand TM47 90-Day Report & TM30 Deadline Calculator"
+message: "If you use this library in your application or guide, please cite it as below."
+type: software
+authors:
+  - name: "ThaiVisa.net"
+    website: "https://thaivisa.net/"
+repository-code: "https://github.com/ThaiVisa/thailand-tm47-calendar"
+url: "https://thaivisa.net/tools/90-day-report/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - thailand
+  - tm47
+  - tm30
+  - 90-day-report
