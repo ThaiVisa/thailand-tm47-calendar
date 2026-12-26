@@ -1,0 +1,33 @@
+{
+  "title": "Thailand TM47 Calendar: 90-Day Reporting Window & TM30 24-Hour Deadline Calculator",
+  "upload_type": "software",
+  "description": "<p>Zero-dependency ES Modules and TypeScript calculator for Thailand Immigration TM47 90-day reporting windows (15 days before to 7 days after due date) and TM30 24-hour Bangkok-time accommodation notification deadlines.</p><p>Maintained by <a href=\"https://thaivisa.net/tools/90-day-report/\">ThaiVisa.net</a>.</p>",
+  "creators": [
+    {
+      "name": "ThaiVisa.net",
+      "affiliation": "ThaiVisa.net"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Thailand",
+    "TM47",
+    "90-day report",
+    "TM30",
+    "immigration",
+    "calendar",
+    "TypeScript"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thaivisa.net/tools/90-day-report/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://thaivisa.net/tools/tm30/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
